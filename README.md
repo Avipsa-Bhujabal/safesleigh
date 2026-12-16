@@ -32,6 +32,14 @@ SafeSleigh lets anyone describe a gift in normal words ("weighted sleep sack for
 
 ---
 
+## Screenshots
+
+| Home | 🔴 Recalled product | 🟡 Check carefully | 🟢 No recall found |
+|------|--------------------|--------------------|-------------------|
+| ![Home screen](screenshots/home.png) | ![Red verdict](screenshots/verdict-red.png) | ![Yellow verdict](screenshots/verdict-yellow.png) | ![Green verdict](screenshots/verdict-green.png) |
+
+---
+
 ## Step-by-step: what each step does and why
 
 ### Step 0: Setup (5 min)
